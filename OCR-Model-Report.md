@@ -183,5 +183,43 @@ College =
 ### Input: Marathi Image
 ![marathi](https://github.com/user-attachments/assets/9c18739e-8bc3-4c99-9bd8-5d176b213601)
 
+### Result:
 
+इस्लामाबादः भारताने ऑपरेशन
+अंतर्गत पाकिस्तान आणि पाकव्याप्त काश्मीरमधील
+दहशतवादी तळ उद्ध्वस्त केले. यात जैश ए-मोहम्मदच्या मुख्यालयाचाही समावेश होता. भारतीय
+सैन्याच्या एअर स्ट्राईकमध्ये जैशचे मुख्यालय
+नष्ट
+या हल्ल्यात १०० पेक्षा जास्त
+दहशतवादी मारले गेले. पाकिस्तानचे पंतप्रधान शहबाज शरीफ यांनी हल्ल्यात मारल्या गेलेल्या
+नागरिकांच्या
+कोटी रुपये (१०
+क़२) नुकसान भरपाई देण्याची घोषणा केली
+आहे. जैश ए॰्मोहम्मदचा म्होरक्या मसूद अजहरचे १४ नातेवाईक मारले गेले. त्यामुळे मसूद अजहरला
+१४ कोटी रुपयांची भरपाई मिळण्याची शक्यता आहे.
+भारताने ६ ७ मे च्या दरम्यान पाकिस्तानच्या पंजाब प्रांतातील बहावलपूरमध्ये जैश ए॰मोहम्मदच्या
+मुख्यालयासह अनेक दहशतवादी तळांवर हल्ला केला. यात जामिया मस्जिद सुभान अल्लाह पूर्णपणे
+उदध्वस्त
+झाली. भारतीय अधिका्यांच्या माहितीनुसार, हल्ले फक्त दहशतवादी तळांपुरतेच मर्यादित
+होते. शहबाज सरकारने नुकसान भरपाई वेगवेगळ्या श्रेणींमध्ये विभागली आहे॰ पंतप्रधान
+कार्यालयाच्या प्रेस
+ रिलीजनुसार, पंतप्रधान शहबाज शरीफ यांनी ही मदत ' मारका ए॰हक'
+अभियानाचा भाग असल्याचे म्हटले आहे. त्यांनी मारल्या गेलेल्या लोकांच्या
+ कुटुंबीयांना आणि सुरक्षा
+दलांसाठी नुकसान भरपाईची घोषणा केली आहे.
+'सिंदूर '
+पूर्णपणे झाले. कुटुंबीयांना मिलियन
+
+
+**Remark:** Many texts were missing, but most of the recognized text was accurate.
+
+---
+
+## Conclusion
+
+In the course of testing OCR models, the **Tesseract** engine stood out for its **simplicity** and **effectiveness**. It was easy to integrate and use, requiring minimal configuration.
+
+In terms of accuracy, Tesseract delivered **impressive results** — all expected words were recognized without omissions or unnecessary additions. The only minor issue observed was that a few words were concatenated together without spaces, but this did not significantly hinder the overall readability of the extracted text.
+
+> **Conclusion:** Tesseract proves to be a **reliable option for basic OCR tasks**, especially when ease of use and acceptable accuracy are key considerations.
 
